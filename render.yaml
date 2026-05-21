@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: tgpt-api
+    runtime: docker
+    plan: free
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: RATE_LIMIT_PER_MINUTE
+        value: 60
+      - key: FAILOVER_ENABLED
+        value: true
+      - key: DYNAMIC_MODELS
+        value: true
+      # Add your API keys here for premium models
+      # - key: OPENAI_API_KEY
+      #   sync: false
+      # - key: DEEPSEEK_API_KEY
+      #   sync: false
+      # - key: GEMINI_API_KEY
+      #   sync: false
+      # - key: GROQ_API_KEY
+      #   sync: false
+      # - key: SERVER_API_KEY
+      #   sync: false
